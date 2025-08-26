@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tags
+  -->
+  <title>MBAcode</title>
+  <meta name="title" content="MBA code">
+  <meta name="description" content="This is a education html template made by codewithsadee">
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/lgo.png" type="image/svg+xml">
+
+  <!-- 
+    - custom font link
+  -->
+  <link rel="stylesheet" href="./assets/font/font.css">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image" href="./assets/images/hero-banner.png">
+  <link rel="preload" as="image" href="./assets/images/hero-bg.png">
+
+</head>
+
+<body>
+
+  <!-- 
+    - PRELOADER
+  -->
+
+  <div class="preloader" data-preloader>
+    <div class="circle" data-circle></div>
+  </div>
+
+
+
+
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+        <img src="./assets/images/lgo.png" width="145" height="27" alt="Bimba coding">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <div class="navbar-top">
+          <a href="#" class="logo">
+            <img src="./assets/images/lgo.png" width="145" height="27" alt="Bimba coding">
+          </a>
+
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link title-sm" data-nav-link>Home</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#category" class="navbar-link title-sm" data-nav-link>Kategori</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link title-sm" data-nav-link>Tentang</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#courses" class="navbar-link title-sm" data-nav-link>Kursus</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#" class="navbar-link title-sm" data-nav-link>Kontak</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <a href="#" class="btn btn-secondary">Start Free Trial</a>
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <div class="overlay" data-overlay data-nav-toggler></div>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section id="home" class="section hero has-bg-image" aria-labelledby="hero-label"
+        style="background-image: url('./assets/images/hero-bg.png')">
+        <div class="container">
+
+          <div class="hero-content">
+
+            <h1 class="headline-lg" id="hero-label">
+              Belajar <span class="span">Sambil Bermain, </span> Mengembangkan Diri dengan Coding
+            </h1>
+
+            <p class="title-md has-before">
+              Semua hal yang terlihat rumit itu sesungguhnya sederhana.
+            </p>
+
+            <div class="btn-group">
+              <a href="#" class="btn btn-primary">Get Started Now</a>
+
+              <a href="#" class="btn btn-secondary">Get Started Now</a>
+            </div>
+
+          </div>
+
+          <figure class="hero-banner">
+            <img src="./assets/images/udahah.png" width="590" height="620" alt="hero banner" class="w-100">
+          </figure>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #CATEGORY
+      -->
+
+      <section id="category" class="section category has-bg-image" aria-labelledby="category-label"
+        style="background-image: url('./assets/images/category-bg.png')">
+        <div class="container">
+
+          <p class="title-sm text-center section-subtitle" id="category-label">Kursus Kategori</p>
+
+          <h2 class="headline-md text-center section-title">
+            Telusuri <span class="span has-after">Kategori Teratas</span>
+          </h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="card category-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/coding.png" width="72" height="72" loading="lazy"
+                    alt="Data Science icon">
+                </div>
+
+                <div>
+                  <h3 class="title-lg">PHP</h3>
+
+                  <p class="title-sm">Isi jika sudah di upload</p>
+                </div>
+
+                <a href="#" class="layer-link" aria-label="PHP"></a>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="card category-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/security.png" width="72" height="72" loading="lazy"
+                    alt="HTML">
+                </div>
+
+                <div>
+                  <h3 class="title-lg">HTML</h3>
+
+                  <p class="title-sm">Isi jika sudah di upload</p>
+                </div>
+
+                <a href="#" class="layer-link" aria-label="UI/UX Design Category"></a>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="card category-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/js.png" width="72" height="72" loading="lazy"
+                    alt="Javascript dan CSS">
+                </div>
+
+                <div>
+                  <h3 class="title-lg">Javascript dan CSS</h3>
+
+                  <p class="title-sm">Isi jika sudah di upload</p>
+                </div>
+
+                <a href="#" class="layer-link" aria-label="Modern Physics Category"></a>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="card category-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/c-.png" width="72" height="72" loading="lazy"
+                    alt="Music Production icon">
+                </div>
+
+                <div>
+                  <h3 class="title-lg">C++</h3>
+
+                  <p class="title-sm">Isi jika sudah di upload</p>
+                </div>
+
+                <a href="#" class="layer-link" aria-label="C++"></a>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="card category-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/python.png" width="72" height="72" loading="lazy"
+                    alt="Python">
+                </div>
+
+                <div>
+                  <h3 class="title-lg">Python</h3>
+
+                  <p class="title-sm">Isi jika sudah di upload</p>
+                </div>
+
+                <a href="#" class="layer-link" aria-label="Data Science Category"></a>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="card category-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/atom.png" width="72" height="72" loading="lazy" alt="React">
+                </div>
+
+                <div>
+                  <h3 class="title-lg">React</h3>
+
+                  <p class="title-sm">Isi jika sudah di upload</p>
+                </div>
+
+                <a href="#" class="layer-link" aria-label="Finances Category"></a>
+
+              </div>
+            </li>
+
+          </ul>
+
+          <a href="#" class="btn btn-primary">Lihat Semua</a>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #ABOUT
+      -->
+
+      <section id="about" class="section about" aria-labelledby="about-label">
+        <div class="container">
+
+          <figure class="about-banner">
+            <img src="./assets/images/ilike.png" width="775" height="685" loading="lazy" alt="about banner"
+              class="w-100">
+
+              <img src="./assets/images/AI-removebg.png" width="775" height="685" loading="lazy" alt="about banner"
+              class="w-100">
+          </figure>
+
+          <div class="about-content">
+
+            <p class="title-sm section-subtitle" id="about-label">Tentang MBAcode</p>
+
+            <h2 class="headline-md section-title">
+              Kami Menyediakan Pendidikan <span class="span has-after">Edukasi</span>
+            </h2>
+
+            <p class="title-sm section-text">
+              <span>Selamat datang di Bimba AIUEO Coding, tempat di mana masa depan cerah anak-anak dimulai.
+              Kami percaya bahwa setiap anak memiliki potensi luar biasa yang bisa dibentuk sejak dini. Dengan menggabungkan metode pembelajaran Bimba AIUEO yang sudah terbukti, yaitu "Belajar Sambil Bermain", kini kami hadir dengan program khusus yang memperkenalkan anak-anak pada dunia coding.</span>
+
+              <span>Mengapa Coding Penting?</span>
+              Coding bukan sekadar membuat program komputer. Lebih dari itu, coding adalah cara untuk melatih logika berpikir, kreativitas, dan kemampuan memecahkan masalah. Anak-anak akan belajar bagaimana cara berpikir sistematis dan terstruktur—sebuah keterampilan yang akan berguna di semua aspek kehidupan mereka.
+
+              <span>Kami ingin mengubah pandangan bahwa coding adalah hal yang rumit dan membosankan. Melalui program yang dirancang khusus untuk anak-anak, kami menjadikannya petualangan yang menyenangkan dan interaktif. Anak-anak tidak hanya belajar, tetapi juga bermain dan menciptakan hal-hal baru yang menarik.</span>
+            </p>
+
+            <ul class="progress-list">
+
+              <li>
+                <div class="progress-label-wrapper">
+                  <p class="title-sm">Fullstack</p>
+
+                  <p class="title-sm">86%</p>
+                </div>
+
+                <div class="progress">
+                  <div class="progress-fill red"></div>
+                </div>
+              </li>
+
+              <li>
+                <div class="progress-label-wrapper">
+                  <p class="title-sm">Frontend</p>
+
+                  <p class="title-sm">67%</p>
+                </div>
+
+                <div class="progress">
+                  <div class="progress-fill green"></div>
+                </div>
+              </li>
+
+              <li>
+                <div class="progress-label-wrapper">
+                  <p class="title-sm">Backend & Development</p>
+
+                  <p class="title-sm">95%</p>
+                </div>
+
+                <div class="progress">
+                  <div class="progress-fill yellow"></div>
+                </div>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #COURSE
+      -->
+
+      <section id="courses" class="section course has-bg-image" aria-labelledby="course-label"
+        style="background-image: url('./assets/images/course-bg.png')">
+        <div class="container">
+
+          <p class="title-sm section-subtitle text-center">Fitur Unggulan</p>
+
+          <h2 class="headline-md section-title text-center" id="course-label">
+            Pilih <span class="span has-after">Kursus</span> Tanpa Batas
+          </h2>
+
+          <ul class="grid-list">
+
+            <li class="card-container">
+              <div class="card course-card">
+
+                <figure class="card-banner">
+                  <img src="./assets/images/html.png" width="370" height="248" loading="lazy"
+                    alt="Dasar-Dasar HTML untuk Pemula" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <div class="wrapper">
+
+                    <p class="title-lg card-price">Rp. XXX</p>
+
+                    <div class="rating-wrapper">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                    </div>
+
+                  </div>
+
+                  <h3 class="title-lg card-title">
+                    Dasar-Dasar HTML untuk Pemula
+                  </h3>
+
+                  <div class="card-meta wrapper">
+
+                    <p class="title-sm">
+                      <img src="./assets/images/file-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">2 Lessons</span>
+                    </p>
+
+                    <p class="title-sm">
+                      <img src="./assets/images/user-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">4k Students</span>
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <a href="#" class="layer-link"
+                  aria-label="Dasar-Dasar HTML untuk Pemula"></a>
+
+              </div>
+            </li>
+
+            <li class="card-container">
+              <div class="card course-card">
+
+                <figure class="card-banner">
+                  <img src="./assets/images/js1.png" width="370" height="248" loading="lazy"
+                    alt="Javascript Untuk Pemula" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <div class="wrapper">
+
+                    <p class="title-lg card-price">Free</p>
+
+                    <div class="rating-wrapper">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                    </div>
+
+                  </div>
+
+                  <h3 class="title-lg card-title">
+                    Belajar Javascript Sangat Asik Untuk Anak-Anak
+                  </h3>
+
+                  <div class="card-meta wrapper">
+
+                    <p class="title-sm">
+                      <img src="./assets/images/file-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">2 Lessons</span>
+                    </p>
+
+                    <p class="title-sm">
+                      <img src="./assets/images/user-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">4k Students</span>
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <a href="#" class="layer-link"
+                  aria-label="Belajar Javascript Sangat Asik Untuk Anak-Anak"></a>
+
+              </div>
+            </li>
+
+            <li class="card-container">
+              <div class="card course-card">
+
+                <figure class="card-banner">
+                  <img src="./assets/images/css.png" width="370" height="248" loading="lazy"
+                    alt="CSS" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <div class="wrapper">
+
+                    <p class="title-lg card-price">$72.39</p>
+
+                    <div class="rating-wrapper">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                    </div>
+
+                  </div>
+
+                  <h3 class="title-lg card-title">
+                    Dengan CSS Kita Dapat Membangun Website Modern Dengan Style Sendiri
+                  </h3>
+
+                  <div class="card-meta wrapper">
+
+                    <p class="title-sm">
+                      <img src="./assets/images/file-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">2 Lessons</span>
+                    </p>
+
+                    <p class="title-sm">
+                      <img src="./assets/images/user-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">4k Students</span>
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <a href="#" class="layer-link"
+                  aria-label="Dengan CSS Kita Dapat Membangun Website Modern Dengan Style Sendiri"></a>
+
+              </div>
+            </li>
+
+            <li class="card-container">
+              <div class="card course-card">
+
+                <figure class="card-banner">
+                  <img src="./assets/images/C++.png" width="370" height="248" loading="lazy"
+                    alt="C++" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <div class="wrapper">
+
+                    <p class="title-lg card-price">$72.39</p>
+
+                    <div class="rating-wrapper">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                    </div>
+
+                  </div>
+
+                  <h3 class="title-lg card-title">
+                    Dengan C++ Kita Membangun Aplikasi Sensor dan Monitoring
+                  </h3>
+
+                  <div class="card-meta wrapper">
+
+                    <p class="title-sm">
+                      <img src="./assets/images/file-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">2 Lessons</span>
+                    </p>
+
+                    <p class="title-sm">
+                      <img src="./assets/images/user-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">4k Students</span>
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <a href="#" class="layer-link"
+                  aria-label="Dengan C++ Kita Membangun Aplikasi Sensor dan Monitoring"></a>
+
+              </div>
+            </li>
+
+            <li class="card-container">
+              <div class="card course-card">
+
+                <figure class="card-banner">
+                  <img src="./assets/images/python1.png" width="370" height="248" loading="lazy"
+                    alt="Bahasa Python untuk Pemula" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <div class="wrapper">
+
+                    <p class="title-lg card-price">Free</p>
+
+                    <div class="rating-wrapper">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                    </div>
+
+                  </div>
+
+                  <h3 class="title-lg card-title">
+                    Bahasa Python Ini Kita Bisa Membuat Animasi Yang Keren
+                  </h3>
+
+                  <div class="card-meta wrapper">
+
+                    <p class="title-sm">
+                      <img src="./assets/images/file-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">2 Lessons</span>
+                    </p>
+
+                    <p class="title-sm">
+                      <img src="./assets/images/user-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">4k Students</span>
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <a href="#" class="layer-link"
+                  aria-label="Bahasa Python Ini Kita Bisa Membuat Animasi Yang Keren"></a>
+
+              </div>
+            </li>
+
+            <li class="card-container">
+              <div class="card course-card">
+
+                <figure class="card-banner">
+                  <img src="./assets/images/react1.png" width="370" height="248" loading="lazy"
+                    alt="Professional Ceramic Moulding for Beginners" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <div class="wrapper">
+
+                    <p class="title-lg card-price">$29.82</p>
+
+                    <div class="rating-wrapper">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                      <img src="./assets/images/star-fill.svg" width="16" height="16" loading="lazy" alt="">
+                    </div>
+
+                  </div>
+
+                  <h3 class="title-lg card-title">
+                    React Adalah Bahasa Yang Sering Di Gunakan Untuk Membuat Website Modern
+                  </h3>
+
+                  <div class="card-meta wrapper">
+
+                    <p class="title-sm">
+                      <img src="./assets/images/file-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">2 Lessons</span>
+                    </p>
+
+                    <p class="title-sm">
+                      <img src="./assets/images/user-outline.svg" width="20" height="20" loading="lazy" alt="">
+
+                      <span class="span">4k Students</span>
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <a href="#" class="layer-link"
+                  aria-label="React Adalah Bahasa Yang Sering Di Gunakan Untuk Membuat Website Modern"></a>
+
+              </div>
+            </li>
+
+          </ul>
+
+          <a href="#" class="btn btn-primary">Akan Mendatang</a>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #CTA
+      -->
+
+      <section class="cta" aria-labelledby="cta-label">
+        <div class="container">
+
+          <h2 class="headline-md section-title" id="cta-label">
+            Pendidikan Adalah Tentang Menciptakan Pemimpin Untuk Masa Depan
+          </h2>
+
+          <a href="#" class="btn btn-tertiary">Daftar Sekarang</a>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer has-bg-image" style="background-image: url('./assets/images/footer-bg.png')">
+
+    <div class="section footer-top">
+      <div class="container">
+
+        <div class="footer-brand">
+
+          <a href="#" class="logo">
+            <img src="./assets/images/lgo.png" width="145" height="27" alt="BI-CO">
+          </a>
+
+          <p class="title-sm footer-text">
+            Misi Kami
+Misi kami adalah mempersiapkan anak-anak Indonesia untuk masa depan digital. Kami ingin membekali mereka dengan keterampilan yang relevan dan penting, sambil tetap menjaga esensi kegembiraan dan keceriaan masa kecil.
+
+Bersama Bimba AIUEO Coding, mari kita wujudkan generasi yang cerdas, kreatif, dan siap menghadapi tantangan global.
+          </p>
+
+          <ul class="social-list">
+
+            <li>
+              <a href="#" class="social-link">
+                <img src="./assets/images/facebook.svg" width="40" height="40" loading="lazy" alt="facebook">
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <img src="./assets/images/twitter.svg" width="40" height="40" loading="lazy" alt="twitter">
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <img src="./assets/images/pinterest.svg" width="40" height="40" loading="lazy" alt="pinterest">
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <img src="./assets/images/instagram.svg" width="40" height="40" loading="lazy" alt="instagram">
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="headline-sm footer-list-title">Links</p>
+          </li>
+
+          <li>
+            <a href="#home" class="title-sm footer-link">Home</a>
+          </li>
+
+          <li>
+            <a href="#about" class="title-sm footer-link">About Us</a>
+          </li>
+
+          <li>
+            <a href="#courses" class="title-sm footer-link">Pricing</a>
+          </li>
+
+          <li>
+            <a href="#category" class="title-sm footer-link">Courses</a>
+          </li>
+
+          <li>
+            <a href="#contact" class="title-sm footer-link">Contact Us</a>
+          </li>
+
+          <li>
+            <a href="#blog" class="title-sm footer-link">Blog</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="headline-sm footer-list-title">Legal</p>
+          </li>
+
+          <li>
+            <a href="#" class="title-sm footer-link">Legal</a>
+          </li>
+
+          <li>
+            <a href="#" class="title-sm footer-link">Tearms of Use</a>
+          </li>
+
+          <li>
+            <a href="#" class="title-sm footer-link">Tearm & Condition</a>
+          </li>
+
+          <li>
+            <a href="#" class="title-sm footer-link">Payment Method</a>
+          </li>
+
+          <li>
+            <a href="#" class="title-sm footer-link">Privacy Policy</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+
+            <p class="headline-sm footer-list-title">Instagram Post</p>
+
+            <ul class="grid-list">
+
+              <li>
+                <img src="./assets/images/pala.png" width="80" height="80" loading="lazy" alt="instagram post"
+                  class="img-cover">
+              </li>
+
+              <li>
+                <img src="./assets/images/pala1.png" width="80" height="80" loading="lazy" alt="instagram post"
+                  class="img-cover">
+              </li>
+
+              <li>
+                <img src="./assets/images/pala2.png" width="80" height="80" loading="lazy" alt="instagram post"
+                  class="img-cover">
+              </li>
+
+              <li>
+                <img src="./assets/images/pala3.png" width="80" height="80" loading="lazy" alt="instagram post"
+                  class="img-cover">
+              </li>
+
+              <li>
+                <img src="./assets/images/pala4.png" width="80" height="80" loading="lazy" alt="instagram post"
+                  class="img-cover">
+              </li>
+
+              <li>
+                <img src="./assets/images/pala5.png" width="80" height="80" loading="lazy" alt="instagram post"
+                  class="img-cover">
+              </li>
+
+            </ul>
+
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <p class="copyright">
+          © Copyright 2025 | Bimba Coding | All Rights Reserved by Aria Oktavianda Putra
+        </p>
+
+      </div>
+    </div>
+
+  </footer>
+  <!-- Modal -->
+<div id="contactModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Contact Us</h2>
+    <p>Silakan isi form di bawah:</p>
+
+    <form>
+      <label>Nama</label>
+      <input type="text" placeholder="Nama Anda" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Email Anda" required>
+
+      <label>Pesan</label>
+      <textarea placeholder="Tulis pesan..." required></textarea>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+</div>
+
+
+
+
+
+  <!-- 
+   - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
